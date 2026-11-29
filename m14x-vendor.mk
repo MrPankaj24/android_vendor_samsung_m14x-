@@ -556,17 +556,14 @@ PRODUCT_PACKAGES += \
     libaudioroute-samsung \
     libavservices_minijail \
     libbeautyshot.arcsoft \
-    libcamera2ndk_vendor \
     libcodec2_hidl@1.0 \
     libcodec2_hidl@1.1 \
-    libcodec2_hidl_plugin \
     libcodec2_simple_component \
     libcodec2_soft_common \
     libcodec2_vndk \
     libdatamod \
     libdrm \
     libdrmresource \
-    libeffects \
     libeffectsconfig \
     libegis_fp_normal_sensor_test \
     libeis_core \
@@ -632,7 +629,6 @@ PRODUCT_PACKAGES += \
     libsynaFpSensorTestNwd \
     libteecl \
     libtinyalsa-samsung \
-    libtinycompress \
     libucm_tlc_comm \
     libucm_tlc_direct_comm \
     libucm_tlc_tz_esecomm \
