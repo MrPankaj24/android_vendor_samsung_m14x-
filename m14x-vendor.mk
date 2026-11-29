@@ -49,7 +49,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/m14x/proprietary/vendor/etc/init.insmod.s5e8535.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/init.insmod.s5e8535.cfg \
     vendor/samsung/m14x/proprietary/vendor/etc/init/android.hardware.audio.service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.audio.service.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/android.hardware.bluetooth@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@1.1-service.rc \
-    vendor/samsung/m14x/proprietary/vendor/etc/init/android.hardware.cas@1.2-service-lazy.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.cas@1.2-service-lazy.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/android.hardware.drm-service.clearkey.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm-service.clearkey.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/android.hardware.drm-service.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm-service.widevine.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/android.hardware.gatekeeper@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper@1.0-service.rc \
@@ -82,7 +81,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/m14x/proprietary/vendor/etc/init/init.vendor.rilcommon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.rilcommon.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/init.vendor.sysfw.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.sysfw.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/lights-default-sec.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/lights-default-sec.rc \
-    vendor/samsung/m14x/proprietary/vendor/etc/init/memtrack.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/memtrack.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/pa_daemon_teegris.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/pa_daemon_teegris.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/power-default-sec.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/power-default-sec.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/samsung.hardware.media.c2@1.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/samsung.hardware.media.c2@1.2-service.rc \
@@ -876,7 +874,6 @@ PRODUCT_PACKAGES += \
     com.samsung.android.biometrics.face.signed \
     com.samsung.android.biometrics.fingerprint.signed \
     com.samsung.android.camera.unihal.signed \
-    android.hardware.cas@1.2-service-lazy.xml \
     android.hardware.sensors@2.0-multihal.xml \
     android.hardware.usb@1.3-service.coral.xml \
     android.hardware.wifi@1.0-service.xml \
@@ -887,7 +884,6 @@ PRODUCT_PACKAGES += \
     hyper-default-sec.xml \
     lights-default-sec.xml \
     manifest_android.hardware.drm-service.widevine.xml \
-    memtrack.xml \
     power-samsung.xml \
     sec_c2_manifest_default0_1_2.xml \
     secaudiohalaidl_manifest.xml \
@@ -902,7 +898,6 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.security.skpm-manifest.xml \
     vendor.samsung.hardware.security.widevine.keyprov-service.xml \
     vendor.samsung.hardware.sehradio_manifest_2_33.xml \
-    vendor.samsung.hardware.snap-default.xml \
     vendor.samsung.hardware.thermal@1.0-manifest.xml \
     vendor.samsung.hardware.tlc.iccc@1.0-manifest.xml \
     vendor.samsung.hardware.tlc.kg-manifest.xml \
@@ -923,7 +918,6 @@ PRODUCT_PACKAGES += \
     fsdbg_vendor \
     hostapd_cli \
     android.hardware.bluetooth@1.1-service.samsung \
-    android.hardware.cas@1.2-service-lazy \
     android.hardware.drm-service.widevine \
     android.hardware.dumpstate-service \
     android.hardware.gatekeeper@1.0-service \
