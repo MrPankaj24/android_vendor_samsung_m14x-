@@ -5524,7 +5524,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libuuid-samsung",
-    stem: "libuuid-samsung",
+    stem: "libuuid",
     owner: "samsung",
     strip: {
         none: true,
@@ -5604,7 +5604,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libvibrator-samsung",
-    stem: "libvibrator-samsung",
+    stem: "libvibrator",
     owner: "samsung",
     strip: {
         none: true,
@@ -6243,7 +6243,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libaudiopreprocessing-samsung",
-    stem: "libaudiopreprocessing-samsung",
+    stem: "libaudiopreprocessing",
     owner: "samsung",
     strip: {
         none: true,
@@ -6331,7 +6331,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libbundlewrapper-samsung",
-    stem: "libbundlewrapper-samsung",
+    stem: "libbundlewrapper",
     owner: "samsung",
     strip: {
         none: true,
@@ -6373,7 +6373,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libdownmix-samsung",
-    stem: "libdownmix-samsung",
+    stem: "libdownmix",
     owner: "samsung",
     strip: {
         none: true,
@@ -6635,7 +6635,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libreverbwrapper-samsung",
-    stem: "libreverbwrapper-samsung",
+    stem: "libreverbwrapper",
     owner: "samsung",
     strip: {
         none: true,
@@ -9551,7 +9551,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libhwc2on1adapter-samsung",
-    stem: "libhwc2on1adapter-samsung",
+    stem: "libhwc2on1adapter",
     owner: "samsung",
     strip: {
         none: true,
@@ -9579,7 +9579,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libhwc2onfbadapter-samsung",
-    stem: "libhwc2onfbadapter-samsung",
+    stem: "libhwc2onfbadapter",
     owner: "samsung",
     strip: {
         none: true,
@@ -9605,7 +9605,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libhyper-samsung",
-    stem: "libhyper-samsung",
+    stem: "libhyper",
     owner: "samsung",
     strip: {
         none: true,
@@ -9663,7 +9663,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libkeystore-engine-wifi-hidl-samsung",
-    stem: "libkeystore-engine-wifi-hidl-samsung",
+    stem: "libkeystore-engine-wifi-hidl",
     owner: "samsung",
     strip: {
         none: true,
@@ -9694,7 +9694,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libkeystore-wifi-hidl-samsung",
-    stem: "libkeystore-wifi-hidl-samsung",
+    stem: "libkeystore-wifi-hidl",
     owner: "samsung",
     strip: {
         none: true,
@@ -9748,7 +9748,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libomp-samsung",
-    stem: "libomp-samsung",
+    stem: "libomp",
     owner: "samsung",
     strip: {
         none: true,
@@ -9870,7 +9870,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "librilutils-samsung",
-    stem: "librilutils-samsung",
+    stem: "librilutils",
     owner: "samsung",
     strip: {
         none: true,
