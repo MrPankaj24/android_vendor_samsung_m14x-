@@ -876,8 +876,6 @@ PRODUCT_PACKAGES += \
     com.samsung.android.biometrics.face.signed \
     com.samsung.android.biometrics.fingerprint.signed \
     com.samsung.android.camera.unihal.signed \
-    compatibility_matrix.xml \
-    manifest.xml \
     android.hardware.cas@1.2-service-lazy.xml \
     android.hardware.sensors@2.0-multihal.xml \
     android.hardware.usb@1.3-service.coral.xml \

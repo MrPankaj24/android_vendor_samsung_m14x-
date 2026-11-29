@@ -11876,24 +11876,6 @@ prebuilt_apex {
 }
 
 prebuilt_etc_xml {
-    name: "compatibility_matrix.xml",
-    owner: "samsung",
-    src: "proprietary/vendor/etc/vintf/compatibility_matrix.xml",
-    filename_from_src: true,
-    sub_dir: "vintf",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "manifest.xml",
-    owner: "samsung",
-    src: "proprietary/vendor/etc/vintf/manifest.xml",
-    filename_from_src: true,
-    sub_dir: "vintf",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "android.hardware.cas@1.2-service-lazy.xml",
     owner: "samsung",
     src: "proprietary/vendor/etc/vintf/manifest/android.hardware.cas@1.2-service-lazy.xml",
