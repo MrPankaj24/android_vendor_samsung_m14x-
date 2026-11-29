@@ -11885,15 +11885,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "android.hardware.usb@1.3-service.coral.xml",
-    owner: "samsung",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.usb@1.3-service.coral.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "android.hardware.wifi@1.0-service.xml",
     owner: "samsung",
     src: "proprietary/vendor/etc/vintf/manifest/android.hardware.wifi@1.0-service.xml",
@@ -12167,14 +12158,6 @@ sh_binary {
     owner: "samsung",
     src: "proprietary/vendor/bin/add.tflite",
     filename: "add.tflite",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "boot_logger",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/boot_logger.sh",
-    filename: "boot_logger.sh",
     soc_specific: true,
 }
 
@@ -12633,41 +12616,6 @@ cc_prebuilt_binary {
                 "libcutils",
                 "libhypervintf",
                 "android.hardware.power-V2-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "android.hardware.usb@1.3-service.coral",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.usb@1.3-service.coral",
-            ],
-            shared_libs: [
-                "android.hardware.usb@1.0",
-                "android.hardware.usb@1.1",
-                "android.hardware.usb@1.2",
-                "android.hardware.usb@1.3",
-                "libbase",
-                "libcutils",
-                "libhardware",
-                "libhidlbase",
-                "liblog",
-                "libutils",
                 "libc++",
                 "libc",
                 "libm",
@@ -13694,14 +13642,6 @@ sh_binary {
     owner: "samsung",
     src: "proprietary/vendor/bin/init.insmod.sh",
     filename: "init.insmod.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "install-recovery",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/install-recovery.sh",
-    filename: "install-recovery.sh",
     soc_specific: true,
 }
 
