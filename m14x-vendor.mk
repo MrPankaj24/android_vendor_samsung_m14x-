@@ -652,14 +652,11 @@ PRODUCT_PACKAGES += \
     libaudioeffectoffload \
     libaudiopreprocessing-samsung \
     libaudiosaplus_sec \
-    libbundlewrapper-samsung \
-    libdownmix-samsung \
     libdynproc \
     libeffectproxy \
     libhapticgenerator \
     libldnhncr \
     libmyspace \
-    libreverbwrapper-samsung \
     libsamsungSoundbooster_plus \
     libswdap \
     libswspatializer \
@@ -803,21 +800,16 @@ PRODUCT_PACKAGES += \
     libgrallocusage \
     libhigh_dynamic_range_bokeh \
     libhwbinder \
-    libhwc2on1adapter-samsung \
-    libhwc2onfbadapter-samsung \
     libhyper-samsung \
     libimgproc_sw.unifunc@common \
     libkeymaster4_1support \
     libkeymaster4support \
-    libkeystore-engine-wifi-hidl-samsung \
-    libkeystore-wifi-hidl-samsung \
     libmeminfo \
     liboemcrypto \
     libomp-samsung \
     libremosaic_wrapper \
     libremosaiclib \
     libril_sem \
-    librilutils-samsung \
     libsamsungcamerahal \
     libsamsungcamerahalutils \
     libsamsungcamerahwl_impl \
