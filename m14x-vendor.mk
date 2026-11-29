@@ -129,7 +129,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/m14x/proprietary/vendor/etc/init/vndservicemanager.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vndservicemanager.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/wifi.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wifi.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/wifi_slsi.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wifi_slsi.rc \
-    vendor/samsung/m14x/proprietary/vendor/etc/linker.config.pb:$(TARGET_COPY_OUT_VENDOR)/etc/linker.config.pb \
     vendor/samsung/m14x/proprietary/vendor/etc/locale/plmn_delta_eng.bin:$(TARGET_COPY_OUT_VENDOR)/etc/locale/plmn_delta_eng.bin \
     vendor/samsung/m14x/proprietary/vendor/etc/locale/plmn_delta_zh-rCN.bin:$(TARGET_COPY_OUT_VENDOR)/etc/locale/plmn_delta_zh-rCN.bin \
     vendor/samsung/m14x/proprietary/vendor/etc/locale/plmn_delta_zh-rHK.bin:$(TARGET_COPY_OUT_VENDOR)/etc/locale/plmn_delta_zh-rHK.bin \
@@ -401,11 +400,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/m14x/proprietary/vendor/lib64/libpuresoftkeymasterdevice-samsung.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpuresoftkeymasterdevice-samsung.so \
     vendor/samsung/m14x/proprietary/vendor/lib64/libsoft_attestation_cert-samsung.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsoft_attestation_cert-samsung.so \
     vendor/samsung/m14x/proprietary/vendor/odm_dlkm/etc/build.prop:$(TARGET_COPY_OUT_VENDOR)/odm_dlkm/etc/build.prop \
-    vendor/samsung/m14x/proprietary/vendor/overlay/ConnectivityOverlay/ConnectivityOverlay.apk:$(TARGET_COPY_OUT_VENDOR)/overlay/ConnectivityOverlay/ConnectivityOverlay.apk \
-    vendor/samsung/m14x/proprietary/vendor/overlay/SoftapOverlayWpa3/SoftapOverlayWpa3.apk:$(TARGET_COPY_OUT_VENDOR)/overlay/SoftapOverlayWpa3/SoftapOverlayWpa3.apk \
-    vendor/samsung/m14x/proprietary/vendor/overlay/TetheringOverlay/TetheringOverlay.apk:$(TARGET_COPY_OUT_VENDOR)/overlay/TetheringOverlay/TetheringOverlay.apk \
-    vendor/samsung/m14x/proprietary/vendor/overlay/TetheringOverlay_Gsi/TetheringOverlay_Gsi.apk:$(TARGET_COPY_OUT_VENDOR)/overlay/TetheringOverlay_Gsi/TetheringOverlay_Gsi.apk \
-    vendor/samsung/m14x/proprietary/vendor/overlay/framework-res__auto_generated_rro_vendor.apk:$(TARGET_COPY_OUT_VENDOR)/overlay/framework-res__auto_generated_rro_vendor.apk \
     vendor/samsung/m14x/proprietary/vendor/recovery-from-boot.p:$(TARGET_COPY_OUT_VENDOR)/recovery-from-boot.p \
     vendor/samsung/m14x/proprietary/vendor/saiv/image_understanding/db/aig_classifier/aig_classifier_cnn.tf:$(TARGET_COPY_OUT_VENDOR)/saiv/image_understanding/db/aig_classifier/aig_classifier_cnn.tf \
     vendor/samsung/m14x/proprietary/vendor/saiv/image_understanding/db/aig_detector/aig_detector_cnn.tflite:$(TARGET_COPY_OUT_VENDOR)/saiv/image_understanding/db/aig_detector/aig_detector_cnn.tflite \
@@ -508,7 +502,6 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.allocator@4.0-impl \
     android.hardware.graphics.mapper@4.0-impl \
     android.hardware.renderscript@1.0-impl \
-    audio.bluetooth.default \
     audio.primary.default \
     audio.primary.s5e8535 \
     audio.r_submix.default \
@@ -589,7 +582,6 @@ PRODUCT_PACKAGES += \
     libgiantmscl \
     libgpudataproducer \
     libgralloctypes \
-    libgui_vendor \
     libhidltransport \
     libhwjpeg \
     libhypermotion_core \
@@ -609,8 +601,6 @@ PRODUCT_PACKAGES += \
     liboemservice \
     libpadm \
     libprofileparamstorage \
-    libprotobuf-cpp-full-3.9.1 \
-    libprotobuf-cpp-lite-3.9.1 \
     libqfp_sensortest \
     librecordalive \
     libsavsac \
@@ -647,9 +637,9 @@ PRODUCT_PACKAGES += \
     libucm_tlc_direct_comm \
     libucm_tlc_tz_esecomm \
     libuniplugin \
-    libuuid \
+    libuuid-samsung \
     libvdis_interface \
-    libvibrator \
+    libvibrator-samsung \
     libvideobeauty.arcsoft \
     libvideobeauty_interface \
     libvra \
@@ -664,16 +654,16 @@ PRODUCT_PACKAGES += \
     sensors.sensorhub \
     shared-file-region-aidl-cpp \
     libaudioeffectoffload \
-    libaudiopreprocessing \
+    libaudiopreprocessing-samsung \
     libaudiosaplus_sec \
-    libbundlewrapper \
-    libdownmix \
+    libbundlewrapper-samsung \
+    libdownmix-samsung \
     libdynproc \
     libeffectproxy \
     libhapticgenerator \
     libldnhncr \
     libmyspace \
-    libreverbwrapper \
+    libreverbwrapper-samsung \
     libsamsungSoundbooster_plus \
     libswdap \
     libswspatializer \
@@ -817,21 +807,21 @@ PRODUCT_PACKAGES += \
     libgrallocusage \
     libhigh_dynamic_range_bokeh \
     libhwbinder \
-    libhwc2on1adapter \
-    libhwc2onfbadapter \
-    libhyper \
+    libhwc2on1adapter-samsung \
+    libhwc2onfbadapter-samsung \
+    libhyper-samsung \
     libimgproc_sw.unifunc@common \
     libkeymaster4_1support \
     libkeymaster4support \
-    libkeystore-engine-wifi-hidl \
-    libkeystore-wifi-hidl \
+    libkeystore-engine-wifi-hidl-samsung \
+    libkeystore-wifi-hidl-samsung \
     libmeminfo \
     liboemcrypto \
-    libomp \
+    libomp-samsung \
     libremosaic_wrapper \
     libremosaiclib \
     libril_sem \
-    librilutils \
+    librilutils-samsung \
     libsamsungcamerahal \
     libsamsungcamerahalutils \
     libsamsungcamerahwl_impl \
@@ -918,14 +908,11 @@ PRODUCT_PACKAGES += \
     compatibility_matrix.xml \
     manifest.xml \
     android.hardware.cas@1.2-service-lazy.xml \
-    android.hardware.drm-service.clearkey.xml \
     android.hardware.sensors@2.0-multihal.xml \
     android.hardware.usb@1.3-service.coral.xml \
-    android.hardware.wifi.hostapd.xml \
-    android.hardware.wifi.supplicant.xml \
     android.hardware.wifi@1.0-service.xml \
     dmd.xml \
-    dumpstate-default.xml \
+    dumpstate-default-samsung.xml \
     engmode_manifest.xml \
     face-default-sec.xml \
     hyper-default-sec.xml \
@@ -955,34 +942,25 @@ PRODUCT_PACKAGES += \
     abox_log \
     add.tflite \
     applypatch \
-    awk \
     boot_logger \
-    boringssl_self_test32 \
-    boringssl_self_test64 \
     cass \
     cbd \
     cld \
     dmd \
-    dumpsys \
     emservice \
     enable_test_mode \
     epic \
     ffcirrus \
     fsdbg_vendor \
     hostapd_cli \
-    android.hardware.audio.service \
     android.hardware.bluetooth@1.1-service.samsung \
     android.hardware.cas@1.2-service-lazy \
-    android.hardware.drm-service.clearkey \
     android.hardware.drm-service.widevine \
     android.hardware.dumpstate-service \
     android.hardware.gatekeeper@1.0-service \
     android.hardware.graphics.allocator@4.0-service \
-    android.hardware.graphics.composer@2.4-service \
     android.hardware.media.omx@1.0-service \
-    android.hardware.memtrack-service.exynos \
     android.hardware.power.samsung-service \
-    android.hardware.sensors@2.0-service.multihal \
     android.hardware.usb@1.3-service.coral \
     android.hardware.wifi@1.0-service \
     gps \
@@ -1014,24 +992,20 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.wifi@2.0-service \
     vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0-service \
     vendor.samsung_slsi.hardware.epic@1.0-service \
-    wpa_supplicant \
     init.insmod \
     install-recovery \
     iod \
-    logwrapper \
     moredump \
     moredump.bin \
     mx_log_collection \
     mx_logger \
     mx_logger_dump \
     secril_config_svc \
-    sh \
     slsi_wlan_udi_log \
     slsi_wlan_udi_log_decode \
     snap_utility_64 \
     snaplite_utility_64 \
     test_model.json \
-    toolbox \
     toybox_vendor \
     tzdaemon \
     tzts_daemon \
@@ -1042,7 +1016,6 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.security.proca@2.0-service \
     vendor.samsung.hardware.security.vaultkeeper@2.0-service \
     vndservice \
-    vndservicemanager \
     wlbtd \
     wpa_cli \
     wvkprov
