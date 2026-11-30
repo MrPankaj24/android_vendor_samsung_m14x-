@@ -17642,6 +17642,8 @@
 (allow vendor_init_33_0 vendor_diag_prop (file (read getattr map open)))
 (allow vendor_init_33_0 vendor_slog_prop (property_service (set)))
 (allow vendor_init_33_0 vendor_slog_prop (file (read getattr map open)))
+(allow vendor_init_33_0 vendor_wifi_prop (property_service (set)))
+(allow vendor_init_33_0 vendor_wifi_prop (file (read getattr map open)))
 (allow vendor_install_recovery account_service_33_0 (service_manager (find)))
 (allow vendor_install_recovery activity_service_33_0 (service_manager (find)))
 (allow vendor_install_recovery ashmem_device_33_0 (chr_file (execute)))
