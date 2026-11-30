@@ -315,6 +315,7 @@ vendor.wlan.ramdump_mode  						u:object_r:vendor_wifi_ramdump_prop:s0
 
 # https://mobilerndhub.sec.samsung.net/its/browse/SEANDROID-6490
 vendor.audio.              u:object_r:vendor_audio_prop:s0
+vendor.bluetooth_fw_ver    u:object_r:vendor_bluetooth_prop:s0
 
 # https://mobilerndhub.sec.samsung.net/its/browse/SEANDROID-6488
 ro.vendor.wifi.sap.interface       u:object_r:vendor_wifi_prop:s0
