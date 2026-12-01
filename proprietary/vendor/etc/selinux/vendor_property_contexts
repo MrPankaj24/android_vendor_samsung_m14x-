@@ -315,7 +315,6 @@ vendor.wlan.ramdump_mode  						u:object_r:vendor_wifi_ramdump_prop:s0
 
 # https://mobilerndhub.sec.samsung.net/its/browse/SEANDROID-6490
 vendor.audio.              u:object_r:vendor_audio_prop:s0
-vendor.bluetooth_fw_ver    u:object_r:vendor_bluetooth_prop:s0
 
 # https://mobilerndhub.sec.samsung.net/its/browse/SEANDROID-6488
 ro.vendor.wifi.sap.interface       u:object_r:vendor_wifi_prop:s0
@@ -325,3 +324,4 @@ ro.vendor.wifi.sap.concurrent.iface 			u:object_r:vendor_wifi_prop:s0
 # empty property_contexts file - this file is used to generate an empty
 # non-platform property context for devices without any property_contexts
 # customizations.
+vendor.bluetooth_fw_ver    u:object_r:vendor_bluetooth_prop:s0
