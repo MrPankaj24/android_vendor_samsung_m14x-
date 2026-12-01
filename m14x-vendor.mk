@@ -476,7 +476,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gatekeeper@1.0-impl \
     android.hardware.graphics.allocator@4.0-impl \
     android.hardware.graphics.mapper@4.0-impl \
-    android.hardware.renderscript@1.0-impl \
     audio.primary.default \
     audio.primary.s5e8535 \
     audio.r_submix.default \
