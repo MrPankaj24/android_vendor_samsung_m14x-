@@ -588,7 +588,6 @@
 /vendor/lib(64)?/hw/android\.hardware\.graphics\.mapper@2\.0-impl-2\.1\.so              u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/libMultiFrameProcessing.snapwrapper.camera.samsung.so			u:object_r:same_process_hal_file:s0
 /efs/etc/poc(/.*)?                  u:object_r:sec_poc_file:s0
-/system/info.extra      u:object_r:info_extra_system_file:s0
 /data/bcmnfc(/.*)?	u:object_r:nfc_data_file:s0
 /data/bio/ir(/.*)?	                              u:object_r:iris_data_file:s0
 /data/tunman(/.*)?	                        u:object_r:tunman_data_file:s0
@@ -1373,7 +1372,6 @@ dev/ttyACM0           																	u:object_r:acm_device:s0
 /dev/mx_0_debug_sampler 	u:object_r:vendor_wlbtd_device:s0
 /dev/scsc_log_in_dram_0		u:object_r:vendor_wlbtd_device:s0
 /data/misc/\.diag_stream                    u:object_r:diagexe_socket:s0
-/system/bin/tee_service         u:object_r:tee_service_daemon_exec:s0
 /vendor/bin/lowi-server         u:object_r:vendor_location_exec:s0
 /vendor/bin/vaultkeeperd	u:object_r:vaultkeeperd_exec:s0
 /mnt/vendor/efs/osc_trim                                    u:object_r:sec_efs_file:s0
@@ -1393,7 +1391,6 @@ dev/ttyACM0           																	u:object_r:acm_device:s0
 /dev/chub_throughput_max			u:object_r:pm_qos_file:s0
 /sys/kernel/gpu/mem_info			u:object_r:sysfs_sgpu:s0
 /sys/devices/soc0/soc_id      u:object_r:sysfs_socinfo:s0
-/system/bin/rsudrkproxyd			u:object_r:rsudrkproxyd_exec:s0
 /vendor/bin/loc_launcher        u:object_r:vendor_location_exec:s0
 /mnt/vendor/efs/hw_offset                                   u:object_r:sec_efs_file:s0
 /vendor/bin/gpu_snapshotd                u:object_r:gpu_snapshotd_exec:s0

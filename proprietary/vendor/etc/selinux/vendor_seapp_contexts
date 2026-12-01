@@ -8,8 +8,6 @@ user=system seinfo=platform name=com.android.data.backup domain=blocked_app type
 user=system seinfo=platform name=com.android.sec.backup.svc domain=blocked_app type=system_app_data_file
 user=_app seinfo=platform name=com.android.data.backup domain=blocked_app type=app_data_file
 user=_app seinfo=platform name=com.android.sec.backup.svc domain=blocked_app type=app_data_file
-user=_app seinfo=aasa_blocked domain=blocked_app type=app_data_file levelFrom=user
-user=system seinfo=aasa_blocked domain=blocked_app type=app_data_file
 user=radio seinfo=platform name=com.shannon.imsservice domain=vendor_ims_app levelFrom=all
 user=radio seinfo=platform name=com.shannon.imsservice:remote domain=vendor_ims_app levelFrom=all
 user=radio seinfo=platform name=com.shannon.rcsservice domain=vendor_rcs_app
